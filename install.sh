@@ -2,7 +2,7 @@
 # Omni Line self-host installer — https://github.com/omni-line/releases
 # Usage:
 #   curl -fsSL https://raw.githubusercontent.com/omni-line/releases/main/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/omni-line/releases/main/install.sh | bash -s -- --version 0.1.3 -y
+#   curl -fsSL https://raw.githubusercontent.com/omni-line/releases/main/install.sh | bash -s -- --version 1.0.11 -y
 #   ./install.sh --dir ./omni-line --yes
 set -euo pipefail
 

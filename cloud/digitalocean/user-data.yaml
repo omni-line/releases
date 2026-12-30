@@ -20,5 +20,5 @@ runcmd:
     export OMNI_DIR=/opt/omni-line
     export OMNI_PORT=8080
     # export OMNI_URL=https://registry.example.com
-    # export OMNI_VERSION=0.1.3
+    # export OMNI_VERSION=1.0.11
     curl -fsSL https://raw.githubusercontent.com/omni-line/releases/main/cloud/cloud-init.sh | bash
